@@ -16,7 +16,7 @@ controlPath:ph.home() / "Documents" / "BAMEngine" / "control.txt"
 - Extremely customisable
 
 - ENGINE THEMES
-- idk what to put here
+- idk what to put here (yet)
 
 - SCRIPTING THEMES
 - Normal text, such as numbers
